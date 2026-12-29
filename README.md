@@ -36,7 +36,7 @@ I specialize in:
 - [**Nutmeg**](https://nutmegs.cc) — Self-hosted stats tracker for pickup soccer groups, with an AI sports desk that writes satirical match reports and player roasts from real stats. (Go, Echo, Templ, HTMX, PostgreSQL, RiverQueue)
 - [**EzAuth**](../ezauth) — Simple, embeddable Go authentication library: email/password, JWT sessions with refresh rotation, OAuth2, magic links, and multi-database support.
 - [**StripeFlow**](../stripeflow) — Pluggable Go library that wires the Stripe Customer Portal into any app: billing portal, webhooks, subscription state, and usage tracking.
-
+- [**StripeFlow**](../caddy-ja3ja4) — A Caddy v2 module for TLS fingerprinting using JA3 and JA4+.
 ---
 
 ## What I Care About
